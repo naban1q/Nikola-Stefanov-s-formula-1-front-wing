@@ -17,7 +17,8 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 |---|---|
 | `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`, `.stl`) |
 | `cad/formula-student-v1/` | Earlier Formula Student front wing, modelled in SolidWorks |
-| `analysis/` | XFLR5 projects, airfoil `.dat` files, polar plots, calculations |
+| `analysis/` | XFLR5 projects, polar plots, calculations |
+| `analysis/airfoils/` | Airfoil profiles (coordinates `.csv`, sketch `.dxf`): NACA 8412 main plane, 100 mm chord |
 | `docs/` | Design decisions, sketches, references |
 | `images/` | Renders, screenshots, build photos |
 
