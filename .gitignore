@@ -1,0 +1,17 @@
+# Fusion 360 / SolidWorks temp and backup files
+*.f3d.bak
+~$*
+*.SLDBAK
+*.swp
+
+# XFLR5 program files (keep only project files like .xfl and .dat)
+*.exe
+*.dll
+
+# 3D printer slicer output
+*.gcode
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

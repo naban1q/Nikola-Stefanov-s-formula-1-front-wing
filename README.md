@@ -1,2 +1,35 @@
-# Nikola-Stefanov-s-formula-1-front-wing
-Designing a Formula Student front wing from concept to build — Fusion 360 CAD, aero analysis, and every iteration documented.
+# F1-Style Active-Aero Front Wing
+
+A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU Sofia): designing and building a 2026 F1-style front wing with active aerodynamics (moving flaps).
+
+## The wing
+
+- **Layout:** 1 main plane + 2 flaps
+- **Active aero:** the flaps move, as on the 2026 F1 regulations
+- **Airfoil:** custom profile, designed for this project
+- **CAD:** Autodesk Fusion 360
+- **Analysis:** XFLR5 (2D airfoil polars, 3D wing analysis)
+- **Manufacturing:** FDM 3D printing
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`, `.stl`) |
+| `cad/formula-student-v1/` | Earlier Formula Student front wing, modelled in SolidWorks |
+| `analysis/` | XFLR5 projects, airfoil `.dat` files, polar plots, calculations |
+| `docs/` | Design decisions, sketches, references |
+| `images/` | Renders, screenshots, build photos |
+
+## Project history
+
+1. **Formula Student front wing (v1):** first design, modelled in SolidWorks, as a learning project in aero and CAD.
+2. **2026 F1-style active-aero wing (current):** new sketches, custom airfoil, moving flaps, modelled in Fusion 360.
+
+## Progress log
+
+- **Dec 2026:** switched from the Formula Student wing to the F1-style active-aero wing. Started modelling the main plane in Fusion 360.
+
+## References
+
+- Joseph Katz, *Race Car Aerodynamics*
