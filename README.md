@@ -30,6 +30,7 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 ## Progress log
 
 - **Dec 2026:** switched from the Formula Student wing to the F1-style active-aero wing. Started modelling the main plane in Fusion 360.
+- **Dec 2026:** changed the orientation of the main plane in Fusion 360.
 
 ## References
 
