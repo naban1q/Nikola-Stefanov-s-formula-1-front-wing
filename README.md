@@ -11,6 +11,12 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 
 Opening Flap 1 cuts drag by **~29%** for ~30% less downforce. Details: [run 1](analysis/cfd/run1_30ms) · [run 2](analysis/cfd/run2_30ms_flap1_open)
 
+## Ground effect (30 m/s, flaps closed)
+
+![Flow with ground plane](images/cfd_ground_effect.gif)
+
+With a ground plane under the wing, downforce rises to **65.7 N (+74% vs. free air)** with 15.8 N drag. Downforce-to-drag improves from 3.5 to **4.15**. Details: [run 3](analysis/cfd/run3_30ms_ground_effect)
+
 ## The wing
 
 - **Layout:** 1 main plane + 2 flaps
@@ -44,6 +50,7 @@ Opening Flap 1 cuts drag by **~29%** for ~30% less downforce. Details: [run 1](a
 - **Dec 2026:** added Flap 1 and Flap 2 — the model now has all three elements (main plane + 2 flaps).
 - **Dec 2026:** added endplates and ran the first CFD test (SOLIDWORKS Flow Simulation, 30 m/s): **≈37.7 N downforce, ≈10.7 N drag, L/D ≈ 3.5**. Details in [`analysis/cfd/run1_30ms`](analysis/cfd/run1_30ms).
 - **Dec 2026:** second CFD test with **Flap 1 rotated open** (active-aero low-drag mode): drag down **29%** (10.7 → 7.6 N), downforce down 30% (37.7 → 26.5 N). Details in [`analysis/cfd/run2_30ms_flap1_open`](analysis/cfd/run2_30ms_flap1_open).
+- **Dec 2026:** third CFD test **with a ground plane** (ground effect), finer mesh (~808k cells): downforce up **74%** to 65.7 N, drag 15.8 N, L/D 4.15. Details in [`analysis/cfd/run3_30ms_ground_effect`](analysis/cfd/run3_30ms_ground_effect).
 
 ## References
 
