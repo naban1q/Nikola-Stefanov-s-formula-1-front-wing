@@ -36,6 +36,7 @@ Same as run 1: no ground plane (no ground effect), fairly coarse mesh, isolated 
 
 ## Files
 
+- `goal_plot_run2.xlsx`: Excel goal plot exported from Flow Simulation (force values and convergence per iteration)
 - `force_x_drag.txt`, `force_y_downforce.txt`, `force_z_side.txt`: force at every solver iteration
 - `global_parameters.txt`: solver progress per iteration
 - `run_info.json`: run summary exported by Flow Simulation

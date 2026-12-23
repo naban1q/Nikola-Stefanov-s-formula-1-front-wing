@@ -39,6 +39,7 @@ Flow trajectories coloured by velocity: [video](flow_trajectories.mp4).
 
 ## Files
 
+- `goal_plot_run1.xlsx`: Excel goal plot exported from Flow Simulation (force values and convergence per iteration)
 - `force_x_drag.txt`, `force_y_downforce.txt`, `force_z_side.txt`: force value at every solver iteration (shows convergence)
 - `global_parameters.txt`: solver progress per iteration
 - `run_info.json`: run summary exported by Flow Simulation (mesh, final goal values, settings)
