@@ -1,0 +1,89 @@
+{
+    "version": 0,
+    "model_name": "F1_2026_front_wing_MAIN_PLANE+FLAPS+ENDPLATES.SLDASM",
+    "project_name": "AIRFLOW_OF_THE_FIRST_F1_WING_I_BUILT",
+    "config_name": "Default",
+    "project_path": "C:\\Users\\User\\Desktop\\SolidworksFstudent\\1\\1.xmlconfig",
+    "finished": true,
+    "mesh": {
+        "cells_total": 120759,
+        "cells_fluid": 120759,
+        "cells_solid": 2641,
+        "cells_fluid_containing_solid": 3211
+    },
+    "telemetry": {
+        "prepare_geometry_finished": "19:46:03+0200",
+        "prepare_geometry_total_time": 2,
+        "cpu_time_solver_total": 150,
+        "iteration": 271,
+        "travel": 2.741360353535389,
+        "phys_time": 0.0,
+        "time_step": 0.0,
+        "last_iteration_finished": "19:48:29+0200",
+        "cpu_time_per_last_iter": 0,
+        "cpu_time_left": 4,
+        "iterations_per_travel": 99
+    },
+    "goals": [
+        {
+            "goal": {
+                "name": "GG Force (X) 1",
+                "unit": "force",
+                "value": 10.735461876680187,
+                "progress": 100.0,
+                "criteria": 0.5989082607931017,
+                "delta": 0.0031149423217335936,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "GG Force (Y) 2",
+                "unit": "force",
+                "value": -37.69814419949797,
+                "progress": 100.0,
+                "criteria": 0.7790651917335213,
+                "delta": 0.020744754553966516,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "GG Force (Z) 3",
+                "unit": "force",
+                "value": 0.0006479275318378441,
+                "progress": 100.0,
+                "criteria": 0.00259492844918201,
+                "delta": 0.002470453160977808,
+                "use_in_convergence": true
+            }
+        }
+    ],
+    "settings": {
+        "default_fluids": [
+            "Air"
+        ],
+        "analysis_type": "external",
+        "heat_conduction_in_solids": false,
+        "radiation": false,
+        "time_dependent": false,
+        "gravity": false,
+        "flow_type": "laminar and turbulent",
+        "cavitation": false,
+        "high_mach_number": true,
+        "free_surface": false,
+        "structural": false,
+        "electromagnetism": false
+    },
+    "system_info": {
+        "product_name": "Flow Simulation 2023  x64 / 6175 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2",
+        "cad_version": "SOLIDWORKS 2023 SP5.0",
+        "computer_name": "DESKTOP-EA2D392",
+        "user_name": "User",
+        "os": "Windows 11 (or higher) (Version 10.0.26300)",
+        "cpu": "AMD Ryzen 5 5500                               ",
+        "number_of_cores": 12,
+        "memory_avail": 19365,
+        "memory_total": 32639
+    }
+}

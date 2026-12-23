@@ -8,16 +8,17 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 - **Active aero:** the flaps move, as on the 2026 F1 regulations
 - **Airfoil:** custom profile, designed for this project
 - **CAD:** Autodesk Fusion 360
-- **Analysis:** XFLR5 (2D airfoil polars, 3D wing analysis)
+- **Analysis:** XFLR5 (2D airfoil polars, 3D wing analysis), SOLIDWORKS Flow Simulation (CFD)
 - **Manufacturing:** FDM 3D printing
 
 ## Repository layout
 
 | Folder | Contents |
 |---|---|
-| `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`, `.stl`) |
+| `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`), incl. full assembly with endplates and a 15°-rotated version |
 | `cad/formula-student-v1/` | Earlier Formula Student front wing, modelled in SolidWorks |
 | `analysis/` | XFLR5 projects, polar plots, calculations |
+| `analysis/cfd/` | CFD runs with setup, results and convergence data |
 | `analysis/airfoils/` | Airfoil profiles (coordinates `.csv`, sketch `.dxf`): NACA 8412 main plane, 100 mm chord |
 | `docs/` | Design decisions, sketches, references |
 | `images/` | Renders, screenshots, build photos |
@@ -32,6 +33,7 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 - **Dec 2026:** switched from the Formula Student wing to the F1-style active-aero wing. Started modelling the main plane in Fusion 360.
 - **Dec 2026:** changed the orientation of the main plane in Fusion 360.
 - **Dec 2026:** added Flap 1 and Flap 2 — the model now has all three elements (main plane + 2 flaps).
+- **Dec 2026:** added endplates, made a 15°-rotated version, and ran the first CFD test (SOLIDWORKS Flow Simulation, 30 m/s): **≈37.7 N downforce, ≈10.7 N drag, L/D ≈ 3.5**. Details in [`analysis/cfd/run1_30ms`](analysis/cfd/run1_30ms).
 
 ## References
 
