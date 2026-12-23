@@ -2,6 +2,10 @@
 
 A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU Sofia): designing and building a 2026 F1-style front wing with active aerodynamics (moving flaps).
 
+![CFD flow trajectories around the front wing at 30 m/s](images/cfd_flow_trajectories.gif)
+
+*First CFD test (SOLIDWORKS Flow Simulation, 30 m/s): ≈37.7 N downforce, ≈10.7 N drag. [Full-quality video](analysis/cfd/run1_30ms/flow_trajectories.mp4) · [results](analysis/cfd/run1_30ms)*
+
 ## The wing
 
 - **Layout:** 1 main plane + 2 flaps

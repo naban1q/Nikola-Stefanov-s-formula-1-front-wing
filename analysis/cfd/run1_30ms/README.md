@@ -31,6 +31,12 @@ First airflow simulation of the full front wing assembly
 - Fairly coarse mesh; a mesh-refinement check is the next step before trusting the exact numbers.
 - Isolated wing: no nose, wheels or car body.
 
+## Flow visualisation
+
+![Flow trajectories coloured by velocity](../../../images/cfd_flow_trajectories.jpg)
+
+Flow trajectories coloured by velocity: [video](flow_trajectories.mp4).
+
 ## Files
 
 - `force_x_drag.txt`, `force_y_downforce.txt`, `force_z_side.txt`: force value at every solver iteration (shows convergence)
