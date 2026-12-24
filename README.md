@@ -9,6 +9,19 @@ A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU 
 The finished base of the wing (main plane + middle part + working flaps) in corner mode, over a ground plane:
 **67.3 N downforce, 17.0 N drag** (downforce/drag ≈ 4.0). Details: [run 4](analysis/cfd/run4_30ms_final_corner_mode_ground)
 
+### Speed sweep: 30 → 60 m/s
+
+![Forces vs speed](images/speed_sweep_forces.png)
+
+| Speed | Downforce | Drag | Downforce / drag |
+|---|---|---|---|
+| 30 m/s (108 km/h) | 67.3 N | 17.0 N | 3.97 |
+| 40 m/s (144 km/h) | 122.7 N | 29.7 N | 4.13 |
+| 50 m/s (180 km/h) | 198.8 N | 46.7 N | 4.25 |
+| 60 m/s (216 km/h) | **256.1 N** | 66.2 N | 3.87 |
+
+Forces grow with speed squared, as expected, and downforce-to-drag stays around 4. Details: [run 5](analysis/cfd/run5_speed_sweep_corner_mode)
+
 ## Active aero: CFD results (30 m/s)
 
 | Flaps closed (high downforce) | Flap 1 open (low drag) |
@@ -59,6 +72,7 @@ With a ground plane under the wing, downforce rises to **65.7 N (+74% vs. free a
 - **Dec 2026:** second CFD test with **Flap 1 rotated open** (active-aero low-drag mode): drag down **29%** (10.7 → 7.6 N), downforce down 30% (37.7 → 26.5 N). Details in [`analysis/cfd/run2_30ms_flap1_open`](analysis/cfd/run2_30ms_flap1_open).
 - **Dec 2026:** third CFD test **with a ground plane** (ground effect), finer mesh (~808k cells): downforce up **74%** to 65.7 N, drag 15.8 N, L/D 4.15. Details in [`analysis/cfd/run3_30ms_ground_effect`](analysis/cfd/run3_30ms_ground_effect).
 - **Dec 2026:** finished the base of the wing: added the **middle part and working flaps**, with corner-mode and 15°-open versions. Fourth CFD test (corner mode, with ground, surface goals on the wing): **67.3 N downforce, 17.0 N drag**. Details in [`analysis/cfd/run4_30ms_final_corner_mode_ground`](analysis/cfd/run4_30ms_final_corner_mode_ground).
+- **Dec 2026:** speed sweep of the finished wing (corner mode, with ground) at **40, 50 and 60 m/s**: up to **256 N downforce and 66 N drag at 60 m/s (216 km/h)**; forces follow the v² trend. Details in [`analysis/cfd/run5_speed_sweep_corner_mode`](analysis/cfd/run5_speed_sweep_corner_mode).
 
 ## References
 
