@@ -2,6 +2,13 @@
 
 A personal engineering project by Nikola Stefanov (Aeronautical Engineering, TU Sofia): designing and building a 2026 F1-style front wing with active aerodynamics (moving flaps).
 
+## Finished wing: corner mode with ground (30 m/s)
+
+![Flow around the finished front wing](images/cfd_final_wing.gif)
+
+The finished base of the wing (main plane + middle part + working flaps) in corner mode, over a ground plane:
+**67.3 N downforce, 17.0 N drag** (downforce/drag ≈ 4.0). Details: [run 4](analysis/cfd/run4_30ms_final_corner_mode_ground)
+
 ## Active aero: CFD results (30 m/s)
 
 | Flaps closed (high downforce) | Flap 1 open (low drag) |
@@ -19,8 +26,8 @@ With a ground plane under the wing, downforce rises to **65.7 N (+74% vs. free a
 
 ## The wing
 
-- **Layout:** 1 main plane + 2 flaps
-- **Active aero:** the flaps move, as on the 2026 F1 regulations
+- **Layout:** main plane + middle part + 2 working flaps, with endplates
+- **Active aero:** the flaps move, as on the 2026 F1 regulations: closed in **corner mode** (max downforce), opened 15° for the straights (low drag)
 - **Airfoil:** custom profile, designed for this project
 - **CAD:** Autodesk Fusion 360
 - **Analysis:** XFLR5 (2D airfoil polars, 3D wing analysis), SOLIDWORKS Flow Simulation (CFD)
@@ -30,10 +37,10 @@ With a ground plane under the wing, downforce rises to **65.7 N (+74% vs. free a
 
 | Folder | Contents |
 |---|---|
-| `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`), incl. full assembly with endplates and a version with Flap 1 rotated open (15°) |
+| `cad/fusion/` | Current F1 wing model (Fusion 360 exports: `.f3d`, `.step`), incl. the finished wing in corner mode and with flaps opened 15° (`..._MIDDLEPART+WORKINGFLAPS_...`), and earlier versions |
 | `cad/formula-student-v1/` | Earlier Formula Student front wing, modelled in SolidWorks |
 | `analysis/` | XFLR5 projects, polar plots, calculations |
-| `analysis/cfd/` | CFD runs with setup, results and convergence data |
+| `analysis/cfd/` | CFD runs with setup, results and convergence data, plus a cut-plot video (`cut_plot_analysis.mp4`) |
 | `analysis/airfoils/` | Airfoil profiles (coordinates `.csv`, sketch `.dxf`): NACA 8412 main plane, 100 mm chord |
 | `docs/` | Design decisions, sketches, references |
 | `images/` | Renders, screenshots, build photos |
@@ -51,6 +58,7 @@ With a ground plane under the wing, downforce rises to **65.7 N (+74% vs. free a
 - **Dec 2026:** added endplates and ran the first CFD test (SOLIDWORKS Flow Simulation, 30 m/s): **≈37.7 N downforce, ≈10.7 N drag, L/D ≈ 3.5**. Details in [`analysis/cfd/run1_30ms`](analysis/cfd/run1_30ms).
 - **Dec 2026:** second CFD test with **Flap 1 rotated open** (active-aero low-drag mode): drag down **29%** (10.7 → 7.6 N), downforce down 30% (37.7 → 26.5 N). Details in [`analysis/cfd/run2_30ms_flap1_open`](analysis/cfd/run2_30ms_flap1_open).
 - **Dec 2026:** third CFD test **with a ground plane** (ground effect), finer mesh (~808k cells): downforce up **74%** to 65.7 N, drag 15.8 N, L/D 4.15. Details in [`analysis/cfd/run3_30ms_ground_effect`](analysis/cfd/run3_30ms_ground_effect).
+- **Dec 2026:** finished the base of the wing: added the **middle part and working flaps**, with corner-mode and 15°-open versions. Fourth CFD test (corner mode, with ground, surface goals on the wing): **67.3 N downforce, 17.0 N drag**. Details in [`analysis/cfd/run4_30ms_final_corner_mode_ground`](analysis/cfd/run4_30ms_final_corner_mode_ground).
 
 ## References
 
